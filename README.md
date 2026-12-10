@@ -63,13 +63,7 @@ docker build -t fdl-app . && docker run -d -p 8888:8888 --name fdl-container --g
 
 然后在浏览器中打开 <http://localhost:8888>，导航至 `tutorials/` 目录。
 
-#### 3. 在自建的云端 GPU 实例上运行（例如 NVIDIA Brev）
-
-NVIDIA 仅以源码和 `Dockerfile` 的形式发布本课程，不提供预构建的容器镜像，也不提供托管的运行环境。
-如需使用云端 GPU，可自行在 [NVIDIA Brev](https://brev.nvidia.com/) 等平台创建 GPU 实例（NVIDIA T4 或 L4 即可运行全部实验），
-然后在实例中按照上文“1. 克隆并在本地运行”或“2. 使用 Docker 运行”的步骤，从本仓库自行搭建环境。
-
-#### 4. 在 NVIDIA DGX Spark 上运行
+#### 3. 在 NVIDIA DGX Spark 上运行
 
 DGX Spark（ARM64 + Blackwell GB10 架构）需要专门的构建流程，与上述平台不同。详细步骤、已知问题及排查方法请参见
 [DGX_SPARK.md](DGX_SPARK.md)。
