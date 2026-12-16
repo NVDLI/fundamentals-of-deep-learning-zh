@@ -45,7 +45,6 @@ Installed by `course_content/Dockerfile`, either from
 | requests | 2.32.2 | Apache-2.0 | requirements.txt | https://github.com/psf/requests |
 | sacremoses | 0.1.1 | MIT | requirements.txt | https://github.com/alvations/sacremoses |
 | sentencepiece | 0.2.1 | Apache-2.0 | requirements.txt | https://github.com/google/sentencepiece |
-| tables | 3.9.2 | BSD-3-Clause | requirements.txt | https://github.com/PyTables/PyTables |
 | testbook | 0.4.2 | BSD-3-Clause | requirements.txt | https://github.com/nteract/testbook |
 | tqdm | 4.66.3 | MPL-2.0 AND MIT | requirements.txt | https://github.com/tqdm/tqdm |
 | transformers | 5.17.0 | Apache-2.0 | requirements.txt | https://github.com/huggingface/transformers |
@@ -316,15 +315,6 @@ License Text (https://spdx.org/licenses/MIT.html)
 License Text (https://spdx.org/licenses/Apache-2.0.html)
 
     Copyright 2016 Google Inc.
-
-**Copyright PyTables maintainers - BSD 3-clause License** (tables 3.9.2)
-License Text (https://spdx.org/licenses/BSD-3-Clause.html)
-
-    Copyright (c) 2002-2004 by Francesc Alted
-    Copyright (c) 2005-2007 by Carabos Coop. V.
-    Copyright (c) 2008-2010 by Francesc Alted
-    Copyright (c) 2011-2021 by PyTables maintainers
-    All rights reserved.
 
 **Copyright nteract - BSD 3-clause License** (testbook 0.4.2)
 License Text (https://spdx.org/licenses/BSD-3-Clause.html)
